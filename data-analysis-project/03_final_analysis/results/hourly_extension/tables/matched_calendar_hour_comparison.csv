@@ -1,0 +1,7 @@
+﻿period,group,rain_date_hour_rows,rain_unique_dates,matched_date_hour_rows,matched_unique_dates,mean_relative_difference_pct,median_relative_difference_pct
+evening,3plus,23,16,11,7,-3.521643514895487,-3.441212479419087
+evening,light,59,44,28,20,-0.2506792733449789,-0.3311209283837546
+midday,3plus,30,21,17,11,-7.978012158450753,-6.323100018146121
+midday,light,60,43,22,16,-5.110482410856135,-6.463896000272468
+morning,3plus,12,9,4,4,-2.6714064094397276,-1.9028719186196918
+morning,light,66,44,37,25,0.276220031105737,-0.18638751488887495

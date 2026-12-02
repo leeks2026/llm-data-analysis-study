@@ -1,0 +1,7 @@
+data/raw/
+results/interim/
+results/tables/
+results/hourly_extension/tables/joined_hourly_panel.csv
+results/hourly_extension/analysis_audit.json
+__pycache__/
+.ipynb_checkpoints/
